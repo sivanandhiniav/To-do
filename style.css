@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #fff0f5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.todo-card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(220, 120, 150, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #d85b86;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a47b89;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 2px solid #f6c7d5;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #df83a3;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+#addBtn {
+    background: #e887a8;
+    color: white;
+    padding: 12px 18px;
+}
+
+#addBtn:hover {
+    background: #d96b91;
+}
+
+.task-info {
+    color: #b16c86;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+#taskList {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff2f6;
+    padding: 13px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    color: #654653;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: #b9a5ac;
+}
+
+.complete-btn {
+    background: #f5c4d4;
+    color: #a84c70;
+    padding: 8px 10px;
+}
+
+.delete-btn {
+    background: #f7dce5;
+    color: #c44d75;
+    padding: 8px 10px;
+}
+
+.clear-btn {
+    width: 100%;
+    background: #f8d5e0;
+    color: #b84e75;
+    padding: 13px;
+}
+
+.clear-btn:hover {
+    background: #f2bfd0;
+}
+
+.footer {
+    text-align: center;
+    color: #c58da1;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 400px) {
+    .todo-card {
+        padding: 25px 16px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    #addBtn {
+        padding: 12px;
+    }
+}
